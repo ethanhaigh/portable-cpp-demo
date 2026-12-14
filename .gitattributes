@@ -1,0 +1,4 @@
+* text=auto
+data/message-crlf.txt -text
+data/message.txt text eol=lf
+"data/sample inputs/message.txt" text eol=lf
